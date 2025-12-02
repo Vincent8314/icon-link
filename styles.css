@@ -1,0 +1,81 @@
+*, body, div {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+
+  background-color: var(--background-body);
+  min-height: 100vh;
+  font-family: "Rubik",sans-serif;
+}
+
+:root {
+  --background-body: #304070;
+  --background-icon: #405080;
+  --border-flex3: #444444;
+  --transparent: #0000000;
+  --whiteTransparent: #ffffff0f;
+  --box-shadow: #00000020;
+  --label-text: #bbbbbb;
+}
+    .section-icon-dock {
+      display: flex;
+      width: 100%;
+      
+    }
+    /* Container for all icons */
+    #icon-dock {
+      display: flex;
+      gap: 0.7rem;
+      padding: 0.5rem;
+      background: var(--transparent);
+      border-radius: 8px;
+      width: fit-content;
+      width: min(40rem, 90%);
+      margin: 0 auto;
+      justify-content: center;
+      flex-wrap: wrap;
+      zoom: 1.8;
+    }
+
+    /* Each icon div */
+    .icon {
+      position: relative;
+      margin-top: 1rem;
+      width: 2.8rem;
+      height: 2.8rem;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      background: var(--whiteTransparent);
+      box-shadow: 0 1px 4px 2px var(--box-shadow);
+      transition: transform 0.15s;
+      overflow: visible;
+    }
+    .text-label {
+      position: absolute;
+      top: 3rem;
+      z-index: 1000;
+      font-size: 0.46rem;
+      text-shadow: 0 0 var(--box-shadow);
+      font-weight: 500;
+      letter-spacing: 0.015rem;
+      color: var(--label-text) ;
+    }
+
+    .icon:hover {
+      transform: scale(1.1);
+    }
+    .icon:active {
+      transform: scale(1);
+    }
+
+    .icon img {
+      max-width: 70%;
+      max-height: 70%;
+    }
